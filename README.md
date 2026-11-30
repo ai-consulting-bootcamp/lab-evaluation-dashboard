@@ -1,7 +1,5 @@
 # Evaluation Dashboard
 
-**Track:** Module 5 — Evaluation & strategy · **When:** Week 8, Day 2 · **Status:** Required
-
 This repository contains everything you need for this lab.
 
 ## Files

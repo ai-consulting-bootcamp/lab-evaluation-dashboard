@@ -29,6 +29,19 @@ This lab guides you through building a dashboard in Tableau or PowerBI that visu
 
 ---
 
+## Core path
+
+1. Complete **Part 1: Data Preparation (30-40 minutes)**.
+2. Complete **Step 1: Choose Your Data Source (5-10 min)**.
+3. Complete **Step 2: Clean and Format Data (10-15 min)**.
+4. Complete **Step 3: Prepare Data for Import (5-10 min)**.
+5. Complete **Part 2: Connect Data & Create Visualizations (60-80 minutes)**.
+6. Complete **Step 4: Connect Data to Your BI Tool (10-15 min)**.
+7. Complete **Step 5: Create Score Distribution Histogram (15-20 min)**.
+8. Complete **Step 6: Create Score Distribution by Category (20-25 min)**.
+
+> **Work requirement:** The tips provide guidance and partial templates. They do not provide the complete solution. You must do the work, run the checks, and explain your own result.
+
 ## Introduction
 
 This lab simulates a real-world consulting scenario where you must:
@@ -111,6 +124,9 @@ If you don't have data from previous labs, use the Python script below to genera
 
 2. **Copy and run this script:**
 
+<details>
+<summary>Show code for this step (python)</summary>
+
 ```python
 import pandas as pd
 import numpy as np
@@ -184,10 +200,17 @@ print(f"\nFirst few rows:")
 print(df.head())
 ```
 
+</details>
+
 3. **Run the script:**
+<details>
+<summary>Show code for this step (bash)</summary>
+
 ```bash
 python generate_evaluation_data.py
 ```
+
+</details>
 
 4. **Verify the output:**
    - Check that `evaluation_data.csv` was created
@@ -765,6 +788,9 @@ If you completed the Human-in-the-Loop Lab or LLM Judges Lab from Day 1, you may
 
 If you don't have judge agreement data, use this Python script:
 
+<details>
+<summary>Show code for this step (python)</summary>
+
 ```python
 import pandas as pd
 import numpy as np
@@ -818,6 +844,8 @@ print(f"\nAgreement rate: {df['agreement'].mean():.2%}")
 print(f"\nAgreement by category:")
 print(df.groupby('category')['agreement'].mean())
 ```
+
+</details>
 
 Save this as `judge_agreement_data.csv`.
 
@@ -989,3 +1017,50 @@ This lab has guided you through creating an evaluation score distribution dashbo
 The key takeaway: BI tools like Tableau and PowerBI are for communication, not analysis. Your dashboard should answer "what" and "so what" for stakeholders, while your Python notebooks and statistical analysis answer "how" and "why."
 
 As an AI consultant, being able to translate technical analysis into accessible visualizations is essential for demonstrating business impact and getting stakeholder buy-in for AI initiatives.
+
+---
+
+## Submission Guidelines
+
+Submit one `lab_proof.md` with the code or workflow export, one run or query with its input, the evidence it produced, the final output, and one failure or limitation you hit.
+
+- Make `lab_proof.md` the entry point for the reviewer.
+- Keep supporting files next to it and link them from `lab_proof.md`.
+
+## Progressive tips and templates
+
+Use this section after you try the core path.
+
+### Tip 1: Complete one checkpoint
+
+Finish one task and record its evidence before you start the next task.
+
+### Tip 2: Open only the help for the current task
+
+If the lab contains a collapsed code block, open the block for the current step. The block is a partial template. It is not the complete solution.
+
+### Tip 3: Ask for one missing piece
+
+If you are stuck, state the task, the result you expected, the result you observed, and the smallest check you tried.
+
+## Learning flow and CFU
+
+Use this workflow for the lab.
+
+1. Complete the core path before you start optional work.
+2. Work on one step at a time. Use a 20-minute work block.
+3. After each block, write one sentence: what changed, what you observed, or what you will check next.
+4. If you are stuck for 10 minutes, stop. Record the symptom, two possible causes, and the smallest next check.
+5. Use AI for explanation, review, or debugging. Keep the final code, evidence, and decisions in your own files.
+
+### CFU check
+
+Submit `lab_proof.md` with these five items:
+
+- The lab goal and the artifact that you changed.
+- One input or run and the evidence that it produced.
+- The final output.
+- One failure, limitation, or unanswered question.
+- One reusable rule for your next lab.
+
+Use short sentences. Name files, commands, inputs, and outputs. This check supports clear technical writing, focused task steps, and structured reflection.
